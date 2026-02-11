@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+uploads/
+model/versions/
+model/metadata.json
