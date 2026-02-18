@@ -10,7 +10,6 @@ containerized deployment into a single reproducible pipeline.
 The primary focus of the project is on system design, deployment practices, and MLOps
 principles rather than on maximizing predictive accuracy.
 
----
 
 ## Key Contributions
 
@@ -22,18 +21,14 @@ principles rather than on maximizing predictive accuracy.
 - Docker-based containerized deployment
 - Monitoring and model introspection endpoints
 
----
-
 ## Architecture Overview
 
 The system is structured into modular components:
 
-- **Data Processing**: Feature engineering and dataset preparation
-- **Model Training**: Supervised learning with evaluation and versioning
-- **Model Serving**: API-based inference using FastAPI
-- **Deployment**: Containerized execution using Docker
-
----
+**Data Processing**: Feature engineering and dataset preparation
+**Model Training**: Supervised learning with evaluation and versioning
+**Model Serving**: API-based inference using FastAPI
+**Deployment**: Containerized execution using Docker
 
 ## Project Structure
 
@@ -60,10 +55,6 @@ cloud-native-mlops-platform/
 ├── requirements.txt
 └── README.md
 
-yaml
-Copy code
-
----
 
 ## Machine Learning Pipeline
 
@@ -72,8 +63,6 @@ Copy code
 3. Each training run produces a versioned model artifact
 4. Metadata is stored to ensure traceability and reproducibility
 5. The latest model is automatically loaded by the API for inference
-
----
 
 ## API Endpoints
 
@@ -87,23 +76,17 @@ Copy code
 
 The API provides an automatically generated Swagger UI at `/docs`.
 
----
-
 ## Evaluation
 
 Mean Absolute Error (MAE) is used to validate the correctness and stability of the
 pipeline. Due to the limited size of the prototype dataset, evaluation metrics are
 used primarily to verify system behavior rather than to optimize performance.
 
----
-
 ## Deployment
 
 The application is containerized using Docker to ensure consistent execution across
 environments. Docker encapsulates all dependencies, runtime configuration, and the
 API server into a portable container image.
-
----
 
 ## Conclusion
 
